@@ -6,7 +6,7 @@ import sqlite3
 
 st.title("Student Performance Analysis")
 
-Load dataset
+#Load dataset
 data = pd.read_excel("StudentPerformanceFactors.xlsx")
 df = data.copy()
 
